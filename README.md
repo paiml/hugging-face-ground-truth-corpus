@@ -8,7 +8,6 @@
 [![PMAT Score](https://img.shields.io/badge/PMAT-100%2F100-brightgreen?logo=checkmarx&logoColor=white)](docs/pmat-scorecard.md)
 [![Coverage](https://img.shields.io/badge/coverage-98%25-brightgreen)](https://github.com/paiml/hugging-face-ground-truth-corpus)
 [![Codecov](https://codecov.io/gh/paiml/hugging-face-ground-truth-corpus/branch/master/graph/badge.svg)](https://codecov.io/gh/paiml/hugging-face-ground-truth-corpus)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.paiml-hfgtc.svg)](https://doi.org/10.5281/zenodo.paiml-hfgtc)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/paiml/hugging-face-ground-truth-corpus/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/paiml/hugging-face-ground-truth-corpus)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -267,7 +266,7 @@ A coverage change > 2 percentage points (d ~= 0.5) constitutes a meaningful regr
 
 ### Dependency Locking
 
-Dependencies are locked via `uv.lock` (canonical) and `poetry.lock` (compatibility) for reproducible builds. The lock files are committed to version control and used in CI cache keys. Archived on [Zenodo](https://doi.org/10.5281/zenodo.paiml-hfgtc) and [Software Heritage](https://archive.softwareheritage.org).
+Dependencies are locked via `uv.lock` (canonical) and `poetry.lock` (compatibility) for reproducible builds. The lock files are committed to version control and used in CI cache keys. Archived on [Software Heritage](https://archive.softwareheritage.org).
 
 ```bash
 # Regenerate lock file after dependency changes
@@ -379,8 +378,6 @@ This project cross-references HuggingFace's Rust implementations for validation:
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
-
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feat/my-feature`
 3. Write failing tests first (TDD)
@@ -398,8 +395,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ### Community
 
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-- [Security Policy](SECURITY.md)
 
 ## References
 
